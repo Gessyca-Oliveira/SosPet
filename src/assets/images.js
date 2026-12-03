@@ -16,7 +16,7 @@ export const images = {
   qrcode: require('./fotos/qr-code-pix.jpg'),
   historiaFundadoras: require('./fotos/inelsa-ieline.jpeg'),
   aisha: require('./fotos/aisha.jpeg'),
-  historiaLares: require('./fotos/rota.jpeg'),
+  historiaLares: require('./fotos/sem-lar.png'),
   historiaRotas: require('./fotos/rota.jpeg'),
   historiaCastracao: require('./fotos/acoes-1.jpeg'),
 };
