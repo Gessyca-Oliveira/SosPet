@@ -13,10 +13,10 @@ export const images = {
   avatar1: require('./fotos/mascote1.png'),
   avatar2: require('./fotos/mascote2.png'),
   avatar3: require('./fotos/mascote3.png'),
-  qrcode: null,
+  qrcode: require('./fotos/qr-code-pix.jpg'),
   historiaFundadoras: require('./fotos/inelsa-ieline.jpeg'),
   aisha: require('./fotos/aisha.jpeg'),
-  historiaLares: null, // garagem / casas das voluntárias
+  historiaLares: require('./fotos/rota.jpeg'),
   historiaRotas: require('./fotos/rota.jpeg'),
   historiaCastracao: require('./fotos/acoes-1.jpeg'),
 };
