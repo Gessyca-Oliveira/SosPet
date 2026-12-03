@@ -31,15 +31,6 @@ export default function Hero({ onNavigate }) {
           <Button title="Quero ajudar agora" icon="paw" onPress={() => onNavigate('doar')} />
           <Button title="Conheça a ONG" variant="ghost" onPress={() => onNavigate('sobre')} />
         </View>
-
-        <View style={styles.proof}>
-          <View style={{ flexDirection: 'row' }}>
-            {[images.avatar1, images.avatar2, images.avatar3].map((src, i) => (
-              <Photo key={i} source={src} style={[styles.avatar, { marginLeft: i ? -12 : 0 }]} />
-            ))}
-          </View>
-          <Text style={styles.proofText}>+500 animais já ganharam uma nova chance com a gente.</Text>
-        </View>
       </View>
 
       <View style={[styles.photoCol, isDesktop && styles.photoColDesktop]}>

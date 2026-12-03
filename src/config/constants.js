@@ -1,4 +1,4 @@
-export const PIX_KEY = 'chave-pix';
+export const PIX_KEY = '+55 88 981356969';
 
 export const LINKS = {
   instagram: 'https://www.instagram.com/sospetbanabuiu/',
